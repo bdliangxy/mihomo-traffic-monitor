@@ -1,0 +1,18 @@
+{
+  "controller": "http://127.0.0.1:9090",
+  "secret": "",
+  "database": "data/traffic.db",
+  "sample_interval": 1.0,
+  "screen_refresh": 2.0,
+  "request_timeout": 3.0,
+  "retry_max": 15.0,
+  "top": 15,
+  "view": "all",
+  "missing_grace_samples": 3,
+  "disable_quick_edit": true,
+  "excluded_outbounds": [
+    "DIRECT",
+    "REJECT",
+    "REJECT-DROP"
+  ]
+}
